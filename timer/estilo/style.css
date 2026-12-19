@@ -10,6 +10,7 @@
 
 :root {
    --main-background-color: #32b132b4;
+   --main-inverse-bgcolor: #32b132b5;
    --main-font-color : #1412129d;
 
 }
@@ -22,18 +23,44 @@ body {
 }
 
 header {
-    padding: 10px;
     display: flex;
     align-items: center;
-    justify-content: space-around;
+    justify-content: space-between;
     color: var(--main-font-color);
     background-color: var(--main-background-color);
     box-shadow: 1px 2px 9px #00000075;
 }
 
 header h2 {
+    display: block;
+    margin: auto;
     font-size: 1.75em;
 }
+
+.fa-bars {
+    margin: 4px;
+    border-radius: 5px;
+    padding: 10px;
+    height: 30px;
+    width: 30px;
+    transition: 0.80s;
+}
+
+.fa-bars:hover {
+    cursor: pointer;
+    background-color: var(--main-inverse-bgcolor);
+
+}
+
+
+header > nav {
+    display: none;
+    
+}
+
+
+
+
 
 header > nav > ul {
     list-style: none;
@@ -42,5 +69,7 @@ header > nav > ul {
 
 header > nav > ul > li {
     display: flex;
+    margin-right: 20px;
+    
     
 }
