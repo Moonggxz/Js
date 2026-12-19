@@ -10,20 +10,56 @@
 <body>
 
     <header>
-        <h2>Game of Time</h2>
+        <h2>Timer</h2>
         <div id="menub">
             <i class="fa-solid fa-bars"></i>
         </div>
         <nav>
             <ul>
-                <li>Home</li>
-                <li>Try Lucky</li>
-                <li>About</li>
+                <li><a href="#">Home</a></li>
+                <li><a href="#" id="lucky">Try Lucky</a></li>
+                <li><a href="#">About</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
+
+        <div id="maintxt">
+            
+            <div class="txt">
+                
+                <div id="hour">
+                    00
+                </div>
+                :
+                <div id="min">
+                    00
+                </div>
+                :
+                <div id="sec">
+                    00
+                </div>
+            </div>
+
+            <div id="buttons">
+
+                <div>
+                    <input type="button" value="Start" id="start">
+                </div>
+
+                <div>
+                    <input type="button" value="Stop" id="stop">
+                </div>
+
+                <div>
+                    <input type="button" value="Restart" id="restart">
+                </div>
+
+
+            </div>
+
+        </div>
 
     </main>
 
