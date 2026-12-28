@@ -1,0 +1,129 @@
+@charset 'UTF-8';
+
+@font-face {
+    font-family: 'Dokidoki';
+    src: url('../fontes/DJ5CTRIAL.otf') format('opentype');
+}
+
+
+:root {
+    --main-color: rgb(231, 159, 171);
+    --main-font: 'Dokidoki', sans-serif;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-flow: column;
+    width: 100%;
+    min-height: 100vh;
+    background-color: rgba(128, 128, 128, 0.5);
+}
+
+header {
+    position: static;
+    top: 0;
+    bottom: 0;
+    padding: 5px;  
+    background-image: url('../imagens/fundo01.webp');
+    padding-top: 20px;
+    font-family: var(--main-font);
+    font-weight: bolder;
+    border-radius: 0px 0px 5px 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header h1 {
+    color: rgb(5, 41, 61);
+    margin-left: 15px;
+}
+
+header > nav > ul{
+    list-style-type: none;
+    display: flex;
+}
+
+header > nav > ul > li {
+    font-size: 1.35em;
+    margin-right: 10px;
+}
+
+header > nav > ul > li > a {
+    padding: 10px;
+    text-decoration: none;
+    color: black;
+    border-radius: 8px;
+    transition: 0.5s;
+}
+
+header > nav > ul > li > a:hover {
+    text-decoration:  underline;
+    background-color: #0b153088;
+    color: var(--main-color);
+}
+
+
+main  {
+    margin-top: 35px;
+    display: grid;
+    grid-template-columns: auto 70vw auto;
+    flex: 1;
+}
+
+main section {
+    background-color: aliceblue;
+    margin-bottom: 17px;
+    padding: 10px;
+    border-radius: 3px;
+}
+
+main #caixa01 {
+    grid-area: 1 / 2;
+    
+}
+
+main #caixa02 {
+    grid-area: 1 / 1;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+main #caixa03 {
+    grid-area: 1 / 3;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+@media screen and (max-width: 768px) {
+
+    header {
+        text-align: center;
+        display: block;
+    }
+
+    header ul {
+        display: flex;
+        justify-content: center;
+        font-size: 1em;
+    }
+
+    header > nav > ul > li > a {
+        padding: 3px;
+    }
+
+    main #caixa02 {
+        display: none;
+    }
+    
+    main #caixa03 {
+        display: none;
+    }
+    
+}
